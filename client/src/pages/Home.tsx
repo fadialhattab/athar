@@ -32,7 +32,7 @@ const products: Product[] = [
     name: "فازة سكينة",
     category: "الفخار",
     price: 240,
-    image: "/manus-storage/async-images/Da9YDX06eZxWvsNpYu5KtH/image-2.webp",
+    image: `${import.meta.env.BASE_URL}images/ceramic.webp`,
     imageAlt: "فازة خزفية عاجية مصنوعة يدويًا على قاعدة حجرية فاتحة",
     description: "طين طبيعي، وتفاصيل تحتفظ بأثر اليد.",
     note: "قطعة منفردة",
@@ -42,7 +42,7 @@ const products: Product[] = [
     name: "سلة جنى",
     category: "السعف",
     price: 185,
-    image: "/manus-storage/async-images/Da9YDX06eZxWvsNpYu5KtH/image-3.webp",
+    image: `${import.meta.env.BASE_URL}images/palm.webp`,
     imageAlt: "سلة منسوجة من ألياف النخيل على قاعدة بلون رملي",
     description: "نسج متقن وخامة طبيعية دافئة.",
     note: "نسج يدوي",
@@ -52,7 +52,7 @@ const products: Product[] = [
     name: "صينية جذور",
     category: "الخشب",
     price: 280,
-    image: "/manus-storage/async-images/Da9YDX06eZxWvsNpYu5KtH/image-4.webp",
+    image: `${import.meta.env.BASE_URL}images/wood.webp`,
     imageAlt: "صينية جوز محفورة يدويًا مع كوب خزفي صغير",
     description: "خشب جوز بحواف لينة وحبيبات ظاهرة.",
     note: "خشب جوز",
@@ -181,7 +181,7 @@ export default function Home() {
         <section className="hero" aria-labelledby="hero-title">
           <img
             className="hero-image"
-            src="/manus-storage/async-images/Da9YDX06eZxWvsNpYu5KtH/image-1.webp"
+            src={`${import.meta.env.BASE_URL}images/hero.webp`}
             alt="تشكيلة هادئة من الخزف اليدوي على قاعدة حجرية مضاءة بالشمس"
           />
           <div className="hero-wash" aria-hidden="true" />
